@@ -1,0 +1,110 @@
+<p align="center"><img src="images/home-en-desktop.png" width="600" alt="Desktop Preview" /></p>
+
+<p align="center"><img src="images/logo.png" width="120" alt="RM-BG Logo" /></p>
+
+<h1 align="center">RM-BG + Watermark</h1>
+<p align="center">
+  <strong>Web Utility to Remove Background & Strip AI Watermarks</strong>
+</p>
+
+
+
+<p align="center">
+  <a href="#why">Why</a> ·
+  <a href="#key-features">Features</a> ·
+  <a href="#tech-stack">Tech Stack</a> ·
+  <a href="#quick-start">Quick Start</a> ·
+  <a href="#installation">Installation</a> ·
+  <a href="#preview">Preview</a> ·
+  <a href="#support">Support</a> ·
+  <a href="#license">License</a>
+</p>
+
+
+---
+
+## <a id="why"></a>🕒 Why RM-BG?
+
+Remove image background and strip Gemini / NotebookLM watermarks locally in your browser. Perfect for cleaning up AI-generated assets, creating transparent graphics, or isolating products. Works completely on-device — no images are ever uploaded to a server.
+
+|                              |                                                              |
+| ----------------------------- | ------------------------------------------------------------ |
+| ✅ **Background Removal**    | On-device ISNet model runs locally in your browser |
+| ✅ **Gemini Watermark**       | Strips visible AI watermarks using canvas extraction |
+| ✅ **NotebookLM Watermark**   | Separate support for NotebookLM image export format |
+| ✅ **100% Client-Side**       | Zero servers, zero uploads — absolute privacy |
+| ✅ **Fully Free & Unlimited** | No credits, no accounts, no limits |
+
+## <a id="key-features"></a>🎯 Key Features
+
+| Feature | Status | Description |
+| :--- | :---: | :--- |
+| **Background Removal** | ✅ | Standard background cutout via ISNet model |
+| **Gemini Watermark** | ✅ | Strip SynthID watermark from Gemini exports |
+| **NotebookLM Watermark** | ✅ | Strip footer watermark from NotebookLM exports |
+| **100% Client-Side** | ✅ | Processing happens in-page, no network required |
+| **Multi-Language UI** | ✅ | EN, ID, CN, JP with one-click selector |
+| **Dark/Light Theme** | ✅ | Persistent theme switcher |
+
+## <a id="tech-stack"></a>Tech Stack
+
+- Vite 8 (rolldown)
+- `@imgly/background-removal` (ONNX WebGPU/WASM)
+- Custom canvas-based watermark engine
+- Vanilla JS, zero framework
+
+## <a id="quick-start"></a>Quick Start
+
+Try it live (recommended):
+
+<p align="center"><a href="https://rm-bg.curzy.dev/">rm-bg.curzy.dev</a></p>
+
+Or run locally:
+
+```bash
+git clone https://github.com/diablonickone-eng/RM-Background.git
+cd rm-bg
+npm install
+npm run dev
+```
+
+Then open the printed localhost URL.
+
+## <a id="installation"></a>Installation
+
+Build from source (Node 18+):
+
+```bash
+git https://github.com/diablonickone-eng/RM-Background.git
+cd rm-bg
+npm install
+npm run build
+npm run preview
+```
+
+Output is a static `dist/` folder deployable to any static host (Vercel config included).
+
+## <a id="preview"></a>Preview
+
+<div align="center">
+
+| Home | Before / After |
+|------|----------------|
+| <img src="images/home-en-desktop.png" width="250" alt="Home" /> | <img src="images/before-after-en-desktop.png" width="250" alt="Before and after" /> |
+
+</div>
+
+## <a id="support"></a>☕ Support
+
+If you find this project useful, please consider giving it a ⭐ Star or 🍴 Forking it to show support and keep me motivated to build more exciting open-source projects! Every single star and fork means a lot.
+
+<a href="https://donate.curzy.dev/">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="200" />
+</a>
+
+
+Note: `@imgly/background-removal` dependency is AGPL-3.0 licensed. See <a href="https://github.com/imgly/background-removal-js">imgly/background-removal-js</a>.
+
+<p align="center">
+  <sub>Built with passion as the 20th project of the 50 Projects Challenge by **@Curzyori**</sub>
+</p>
